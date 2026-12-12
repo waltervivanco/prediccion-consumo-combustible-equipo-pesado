@@ -2,8 +2,8 @@
 
 ## Dataset
 
-- Fuente: `data/raw/TL-20240723-202614 WA1200 #05.csv`
-- Archivo preparado: `data/processed/wa1200_eda_ready.csv`
+- Fuente: `data/raw/telemetria_motor.csv`
+- Archivo preparado: `data/processed/telemetria_eda_ready.csv`
 - Registros: 1245
 
 ## Variable objetivo
