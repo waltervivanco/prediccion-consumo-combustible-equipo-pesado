@@ -1,6 +1,6 @@
-# Detección de alto consumo de combustible en cargador frontal WA1200
+# Detección de alto consumo de combustible en equipo pesado
 
-Proyecto MLOps end-to-end que predice eventos de alto consumo de combustible en un cargador frontal Komatsu WA1200 de operación minera, a partir de telemetría del motor. Incluye preparación de datos, entrenamiento, selección de modelo y despliegue como API REST.
+Proyecto MLOps end-to-end que predice eventos de alto consumo de combustible en un equipo pesado de carguío de una operación minera, a partir de telemetría del motor. Incluye preparación de datos, entrenamiento, selección de modelo y despliegue como API REST.
 
 **Stack:** Python · pandas · scikit-learn · FastAPI · joblib  
 **Resultado:** ROC AUC 0.85 · Recall 0.72 sobre la clase de alto consumo  
@@ -10,7 +10,7 @@ Proyecto MLOps end-to-end que predice eventos de alto consumo de combustible en 
 
 ## Por qué importa
 
-El WA1200 es el equipo de carguío que alimenta a los camiones 730E. Es el cuello de botella del ciclo de acarreo: si consume de más, sube el costo por tonelada de toda la operación, no solo el de ese equipo.
+El equipo de carguío es el que alimenta a los camiones de acarreo. Es el cuello de botella del ciclo de carguío y acarreo: si consume de más, sube el costo por tonelada de toda la operación, no solo el de ese equipo.
 
 El sobreconsumo rara vez aparece solo. Suele venir acompañado de una condición que conviene detectar temprano:
 
@@ -83,7 +83,8 @@ artifacts/
   models/       # modelo serializado
   meta/         # columnas de entrada y métricas
 notebooks/
-  01_EDA_WA1200.ipynb   # análisis exploratorio
+  00_carga_inicial.ipynb  # lectura del archivo de telemetría
+  01_EDA_telemetria.ipynb # análisis exploratorio
 reports/
 tests/
 ```

@@ -1,20 +1,20 @@
 ## Descripcion del Proyecto Final
 
 ### Titulo
-Prediccion de eventos de alto consumo en telemetria WA1200
+Prediccion de eventos de alto consumo en telemetria de equipo pesado
 
 ### Problema
-Se busca identificar condiciones operativas asociadas a alto consumo de combustible en motores WA1200 usando datos de telemetria.
+Se busca identificar condiciones operativas asociadas a alto consumo de combustible en el motor de un equipo pesado de carguio usando datos de telemetria.
 
 ### Objetivo de ML
 Entrenar un clasificador binario para predecir la variable `High_Consumption`.
 
 ### Datos
-- Dataset crudo: `data/raw/TL-20240723-202614 WA1200 #05.csv`
-- Dataset procesado: `data/processed/wa1200_eda_ready.csv`
+- Dataset crudo: `data/raw/telemetria_motor.csv`
+- Dataset procesado: `data/processed/telemetria_eda_ready.csv`
 
 ### Flujo de trabajo implementado
-1. EDA y analisis en notebook (`notebooks/01_EDA_WA1200.ipynb`).
+1. EDA y analisis en notebook (`notebooks/01_EDA_telemetria.ipynb`).
 2. Preparacion de datos en script modular (`src/data_preparation.py`).
 3. Entrenamiento de modelos base (`src/train.py`).
 4. Serializacion de artefactos en `artifacts/`.
