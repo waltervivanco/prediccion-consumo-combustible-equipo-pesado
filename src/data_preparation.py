@@ -8,8 +8,8 @@ import pandas as pd
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-RAW_FILE = PROJECT_ROOT / "data" / "raw" / "TL-20240723-202614 WA1200 #05.csv"
-PROCESSED_FILE = PROJECT_ROOT / "data" / "processed" / "wa1200_eda_ready.csv"
+RAW_FILE = PROJECT_ROOT / "data" / "raw" / "telemetria_motor.csv"
+PROCESSED_FILE = PROJECT_ROOT / "data" / "processed" / "telemetria_eda_ready.csv"
 
 
 def fix_text(value: str) -> str:

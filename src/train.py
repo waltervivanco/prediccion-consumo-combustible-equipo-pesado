@@ -25,7 +25,7 @@ from sklearn.preprocessing import RobustScaler
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_FILE = PROJECT_ROOT / "data" / "processed" / "wa1200_eda_ready.csv"
+DATA_FILE = PROJECT_ROOT / "data" / "processed" / "telemetria_eda_ready.csv"
 
 ARTIFACTS_DIR = PROJECT_ROOT / "artifacts"
 MODELS_DIR = ARTIFACTS_DIR / "models"

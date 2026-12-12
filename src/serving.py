@@ -14,7 +14,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODEL_PATH = PROJECT_ROOT / "artifacts" / "models" / "baseline_model.joblib"
 FEATURES_PATH = PROJECT_ROOT / "artifacts" / "meta" / "feature_columns.joblib"
 
-app = FastAPI(title="WA1200 Model API", version="1.0.0")
+app = FastAPI(title="API de prediccion de alto consumo de combustible", version="1.0.0")
 
 model: Any = None
 feature_columns: list[str] = []
